@@ -1,1 +1,1 @@
-web: cd bin/publish && ./dotnet-minimalapi --urls http://*:$PORT
+web: cd bin/publish && exec ./dotnet-minimalapi --urls "http://*:$PORT"
